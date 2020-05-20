@@ -7,5 +7,7 @@ Welcome to the Python Webserver wiki!
 # Command to run web server on windows cmd terminal
 
 py -3 server.py 8080 2> log.txt
- or
+
+or 
+
 python server.py 8080 2> log.txt
