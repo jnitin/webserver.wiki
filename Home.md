@@ -1,4 +1,4 @@
-Welcome to the webserver wiki!
+Welcome to the Python Webserver wiki!
 
 # Features Supported
 1. MultiThreading
