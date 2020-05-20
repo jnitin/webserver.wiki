@@ -24,3 +24,7 @@ Send a GET request:
 Send a HEAD request:
 
     curl -I http://localhost:8080
+
+# Python Version
+
+3.8
