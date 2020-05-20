@@ -13,3 +13,10 @@ py -3 server.py 8080 2> log.txt
 or 
 
 python server.py 8080 2> log.txt
+
+# Test using CuRL
+
+Send a GET request:
+    curl -v http://localhost:8080
+Send a HEAD request:
+    curl -I http://localhost:8080
