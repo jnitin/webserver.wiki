@@ -25,6 +25,7 @@ Send a HEAD request:
 
     curl -I http://localhost:8080
 
-# Python Version
+# Platform 
 
-3.8
+Python 3.8.3
+Windows 10
