@@ -31,7 +31,7 @@ Send a POST Request
 
 Send a PUT Request
 
-    curl -X PUT -T "/path/to/file" "http://myputserver.com/puturl.tmp" 
+    curl -X PUT -T "/path/to/file" "http://localhost:8080/putupload.tmp" 
 
 # Platform 
 
