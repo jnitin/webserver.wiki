@@ -25,6 +25,14 @@ Send a HEAD request:
 
     curl -I http://localhost:8080
 
+Send a POST Request
+
+    curl -d "param1=value1&param2=value2" -X POST http://localhost:8080/data
+
+Send a PUT Request
+
+    curl -X PUT -T "/path/to/file" "http://myputserver.com/puturl.tmp" 
+
 # Platform 
 
 Python 3.8.3
