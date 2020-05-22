@@ -37,6 +37,10 @@ Send a PUT Request
 
     curl -X PUT --upload-file test.txt http://localhost:8080
 
+Sending Multiple GET requests
+
+    curl -X GET http://127.0.0.1:8080/ & curl -X GET http://127.0.0.1:8080/ & curl -X GET http://127.0.0.1:8080/ & curl -X GET http://127.0.0.1:8080/
+
 # Platform 
 
 Python 3.8.3
