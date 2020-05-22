@@ -14,7 +14,7 @@
 
    http://127.0.0.1:8080/subdir/a.html
 
-# txt File
+# TXT File
 
    http://127.0.0.1:8080/subdir/1.txt
 
